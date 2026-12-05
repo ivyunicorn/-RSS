@@ -65,7 +65,7 @@ export const botConfig = {
       { question: "What is your discord & roblox user?", required: true },
       { question: "why should we choose you?", required: true },
       { question: "Why do you want to join?", required: true },
-      { question: "How active are you daily?", required: true },].
+      { question: "How active are you daily?", required: true },],
   
     // Embed colors by application status.
     statusColors: {
